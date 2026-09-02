@@ -8,7 +8,8 @@
 
 window#waybar {
     background: transparent;
-    color: white;
+    color: black;
+    /* color: white; */
 }
 
 #window {
@@ -24,11 +25,12 @@ window#waybar {
 #workspaces button {
     padding: 0 5px;
     background: transparent;
-    color: white;
+    color: black;
+    /* color: white; */
     border-top: 2px solid transparent;
 }
 
-#workspaces button.focused {
+#workspaces button.active {
     color: #c9545d;
     border-top: 2px solid #c9545d;
 }
@@ -99,3 +101,10 @@ window#waybar {
 #tray {
 }
 
+
+menu menuitem check,
+menu menuitem radio,
+menu menuitem arrow {
+    min-height: 14px;
+    min-width: 14px;
+}
