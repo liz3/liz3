@@ -5,8 +5,8 @@ const ready = () =>{
     wrapper.style.opacity = "1"
 }
 
-const id = Math.floor(Math.random() * 4) + 1;
-const path =`./assets/pfp/${id}.png`;
+const id = 1;
+const path =`./assets/pfp/smol.jpg`;
 const element = document.createElement("img");
 const img = new Image();
 img.onload = function() {
